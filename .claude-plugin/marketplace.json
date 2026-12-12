@@ -1,0 +1,5 @@
+{
+  "name": "third-eye-dream",
+  "owner": { "name": "TheStrategicOperator" },
+  "plugins": [{ "name": "third-eye-dream", "source": "./" }]
+}
